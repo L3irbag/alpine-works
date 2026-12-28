@@ -32,6 +32,8 @@ Pour choisir la branche : Steam, clic droit sur Dirt Town, **Propriétés**, **B
 
 ## Installer
 
+**[Télécharger sur Nexus Mods](https://www.nexusmods.com/dirttown/mods/806)**
+
 1. Lance Dirt Town au moins une fois, puis ferme-le.
 2. Extrais tout le zip.
 3. Copie ce qu'il y a **dans** `1_DOSSIER_DU_JEU` dans le dossier du jeu, à côté de `dirttown.exe`.
@@ -79,6 +81,8 @@ Le pack contient le [Dirt Town Mod Loader](https://github.com/veilednet/DirtTown
 **You need** Dirt Town on Steam (Windows), version **0.2.0 (d92831bb5c11)**, **staging5** branch, 16 GB of RAM and 2 GB of free disk space.
 
 **Install**
+
+**[Download on Nexus Mods](https://www.nexusmods.com/dirttown/mods/806)**
 
 1. Run Dirt Town once, then close it.
 2. Extract the whole zip.
