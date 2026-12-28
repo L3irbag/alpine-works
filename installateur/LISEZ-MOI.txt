@@ -1,0 +1,19 @@
+ALPINE WORKS : installation automatique / automatic install
+
+FRANCAIS
+1. Extrais tout le zip (clic droit > Extraire tout).
+2. Ferme Dirt Town, puis double-clique sur INSTALLER.
+   Il trouve ton jeu, telecharge la derniere version depuis GitHub (environ 500 Mo) et range tout au bon endroit.
+   Windows peut afficher un avertissement : Informations complementaires > Executer quand meme.
+3. Relance INSTALLER pour mettre a jour. DESINSTALLER enleve tout et remet tes anciens fichiers. Tes parties restent.
+SIGNALER_UN_BUG range les journaux du jeu dans un zip sur le Bureau, sans ton nom ni ton numero Steam.
+
+ENGLISH
+1. Extract the whole zip (right-click > Extract All).
+2. Close Dirt Town, then double-click INSTALLER.
+   It finds your game, downloads the latest version from GitHub (about 500 MB) and puts everything in the right place.
+   Windows may show a warning: More info > Run anyway.
+3. Run INSTALLER again to update. DESINSTALLER removes everything and puts your previous files back. Your saves stay.
+SIGNALER_UN_BUG puts the game logs in a zip on your Desktop, without your name or Steam number.
+
+(c) 2026 L3IRBAG, tous droits reserves / all rights reserved. https://github.com/L3irbag/alpine-works

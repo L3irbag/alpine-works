@@ -1,0 +1,45 @@
+name: "Bug"
+description: "Quelque chose ne marche pas / Something does not work"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: quoi
+    attributes:
+      label: "Qu'est-ce qui se passe ? / What happens?"
+      description: "Ce que tu faisais, ce que tu attendais, ce qui est arrivé. Une capture aide beaucoup. / What you were doing, what you expected, what happened. A screenshot helps a lot."
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: "Quelle machine, quel lieu ? / Which machine or place?"
+      placeholder: "RW 210, zone industrielle"
+  - type: input
+    id: version
+    attributes:
+      label: "Version du pack / Pack version"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: jeu
+    attributes:
+      label: "Version du jeu / Game version"
+      description: "Elle se lit dans un coin du menu. / Shown in a corner of the menu."
+      placeholder: "0.2.0 (d92831bb5c11), staging5"
+    validations:
+      required: true
+  - type: dropdown
+    id: souvent
+    attributes:
+      label: "Ça arrive / It happens"
+      options:
+        - "à chaque fois / every time"
+        - "de temps en temps / sometimes"
+        - "une seule fois / once"
+  - type: textarea
+    id: journaux
+    attributes:
+      label: "Les journaux / Logs"
+      description: "Lance SIGNALER_UN_BUG et glisse le zip ici. Ton nom et ton numéro Steam en sont effacés. / Run SIGNALER_UN_BUG and drop the zip here. Your name and Steam number are removed."

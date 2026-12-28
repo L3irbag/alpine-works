@@ -4,96 +4,54 @@
 
 **Une grande carte de travaux publics dans les Alpes pour [Dirt Town](https://store.steampowered.com/app/5275590/), avec ses engins, ses bâtiments et ses métiers.** Créée par L3IRBAG.
 
-🇬🇧 [English below](#english)
+🇬🇧 [Read this page in English](README.en.md)
+
+## Télécharger
+
+| Installation | Comment |
+|---|---|
+| **Automatique** | [**Télécharger l'installateur**](https://github.com/L3irbag/alpine-works/releases/latest/download/AlpineWorks_Installateur.zip) : extrais le zip, lance **INSTALLER**, c'est prêt. Il sert aussi à mettre à jour. |
+| **À la main** | [Nexus Mods](https://www.nexusmods.com/dirttown/mods/806) ou la [dernière version](https://github.com/L3irbag/alpine-works/releases/latest) : deux dossiers à copier. |
+
+Il te faut **Dirt Town sur Steam, branche staging5**, version **0.2.0 (d92831bb5c11)**, et **16 Go de mémoire**. Tout est expliqué dans la page [Installation](docs/installation.md).
+
+## Le guide
+
+| Page | Ce que tu y trouves |
+|---|---|
+| [Installation](docs/installation.md) | automatique, à la main, mise à jour, tout enlever |
+| [Les métiers](docs/metiers.md) | routes, béton, carrière, grue, ferme, bois, acier, neige, dépannage : comment faire |
+| [Les machines](docs/machines.md) | 76 machines, remorques et outils, avec photo, poids et prix |
+| [Les touches](docs/touches.md) | les touches communes, puis celles de chaque machine |
+| [Les missions](docs/missions.md) | les 14 missions, étape par étape, et ce qu'elles rapportent |
+| [Dépannage et questions](docs/depannage.md) | quand ça ne marche pas, quand ça rame, les questions courantes |
+| [Nouveautés](NOUVEAUTES.md) | ce qui change à chaque version |
 
 ## Sur la carte
 
-- Un village alpin, une zone industrielle, une carrière, un lac de retenue avec son barrage
-- **14 missions** : routes, canalisations, éboulement, carrière, berge, scierie…
-- **Travaux publics** : terrasser, raboter, poser l'enrobé, couler du béton, faire des bordures, compacter
-- **Carrière** : concasseur, crible et convoyeur mobiles
-- **Agriculture** : du champ au moulin, des pommes au pressoir
-- **Construction** : chantiers à la grue, et démolition
-- **Aciérie**, exploitation forestière, déneigement, entretien des routes, dépannage
-
 <p align="center"><img src="images/carte.jpg" alt="La carte Alpine Works vue de dessus : barrage, village, carrière, zone industrielle" width="560"></p>
 
-![Quelques machines du pack](images/machines.jpg)
+- **Le barrage du Lac Noir** et sa route en lacets
+- **Val des Cimes**, le village, avec son fournil et sa banque
+- **La carrière** et ses gradins, avec un filon de fer
+- **La zone industrielle** : ton dépôt, le concessionnaire, le garage, les centrales à béton et à enrobé, l'aciérie
+- **La ferme**, la minoterie, le pressoir et la scierie
 
-## Ce qu'il te faut
+[![Quelques machines du pack](images/machines.jpg)](docs/machines.md)
 
-| Élément | Version ou taille |
-|---|---|
-| Jeu | Dirt Town sur Steam, Windows, version **0.2.0 (d92831bb5c11)**, branche **staging5** |
-| Mémoire | 16 Go |
-| Disque | 2 Go libres |
+## Bien démarrer
 
-Pour choisir la branche : Steam, clic droit sur Dirt Town, **Propriétés**, **Bêtas**, puis **staging5**.
+1. Commence une **nouvelle partie** sur Alpine Works. Tu as 100 000 $.
+2. `X` fait ce que tu as devant toi. `P` ouvre toutes les fenêtres. C'est presque tout ce qu'il faut savoir.
+3. `Échap` montre la carte et les missions. Pour débuter : *Ferme du Replat : chemin d'accès*.
+4. Les machines s'achètent chez le **concessionnaire**, dans la zone industrielle.
 
-## Installer
+## Un bug, une idée ?
 
-**[Télécharger sur Nexus Mods](https://www.nexusmods.com/dirttown/mods/806)**
-
-1. Lance Dirt Town au moins une fois, puis ferme-le.
-2. Extrais tout le zip.
-3. Copie ce qu'il y a **dans** `1_DOSSIER_DU_JEU` dans le dossier du jeu, à côté de `dirttown.exe`.
-4. Copie ce qu'il y a **dans** `2_DOSSIER_APPDATA` dans `%APPDATA%\Dirt Town\`, dans le dossier qui porte un numéro.
-5. Lance le jeu : « Mod Loader active » s'affiche en bas du menu. Commence une **nouvelle partie** sur Alpine Works.
-
-Le guide avec les images est dans le zip : `GUIDE_INSTALLATION.html`.
-
-## Les touches
-
-| Touche | À quoi elle sert |
-|---|---|
-| `X` | à pied, faire ce que tu as devant toi (maintenu : tous les choix) |
-| `P` | toutes les fenêtres : carte, chantiers, sangles, neige, entretien… |
-| `F7` | HeavyWorks : réglages et toutes les touches |
-| `F8` | voler |
-| `F10` | faire venir un engin du jeu |
-
-## On le sait déjà
-
-- Quelques sapins tombent tout seuls au chargement.
-- En hiver, le nombre d'images par seconde baisse.
-- La carte n'a jamais été essayée à plusieurs.
-- Le pack est fait pour une seule version du jeu : après une mise à jour de Dirt Town, il peut s'arrêter de marcher jusqu'à la version suivante.
-
-## Signaler un bug
-
-Ouvre une fiche dans l'onglet **Issues** : ce que tu faisais, ta version du jeu et une capture d'écran.
+[Ouvre une fiche](https://github.com/L3irbag/alpine-works/issues/new/choose) : elle te demande juste ce qu'il faut. Regarde d'abord [ce qu'on sait déjà](docs/depannage.md#on-le-sait-déjà).
 
 ## Droits
 
-Carte, bâtiments, véhicules et scripts : © 2026 L3IRBAG, tous droits réservés. Ne les remets pas en ligne, en entier ou en morceaux, sans accord écrit. Le code source n'est pas publié.
+Carte, bâtiments, véhicules et scripts : © 2026 L3IRBAG, tous droits réservés. Ne les remets pas en ligne, en entier ou en morceaux, sans accord écrit. Le code source des mods n'est pas publié ; celui de l'installateur se lit dans [`installateur`](installateur).
 
 Le pack contient le [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader) 4.1.7 de veilednet (licence MIT) et Dear ImGui (licence MIT). Les noms de marques appartiennent à leurs propriétaires, qui ne sont pas liés à ce projet. Mod de fan, sans lien avec les créateurs de Dirt Town.
-
----
-
-## English
-
-**A large construction map set in the Alps for Dirt Town, with its own machines, buildings and jobs.** Made by L3IRBAG.
-
-- An alpine village, an industrial area, a quarry, a reservoir and its dam
-- **14 missions**, road works, concrete, crushing, farming, crane building, steelworks, forestry, snow clearing, road care and recovery
-
-**You need** Dirt Town on Steam (Windows), version **0.2.0 (d92831bb5c11)**, **staging5** branch, 16 GB of RAM and 2 GB of free disk space.
-
-**Install**
-
-**[Download on Nexus Mods](https://www.nexusmods.com/dirttown/mods/806)**
-
-1. Run Dirt Town once, then close it.
-2. Extract the whole zip.
-3. Copy everything **inside** `1_DOSSIER_DU_JEU` next to `dirttown.exe`.
-4. Copy everything **inside** `2_DOSSIER_APPDATA` into `%APPDATA%\Dirt Town\`, in the folder named with a number.
-5. Start the game: the menu says "Mod Loader active". Start a **new game** on Alpine Works.
-
-**Keys**: `X` does what is in front of you (hold it for more), `P` opens every window, `F7` settings and keys, `F8` fly, `F10` any machine.
-
-**Known issues**: a few trees fall on loading, lower frame rate in winter, multiplayer never tested, and a game update can break the pack until the next version.
-
-**Bugs**: open an issue with what you were doing, your game version and a screenshot.
-
-**Rights**: map, buildings, vehicles and scripts © 2026 L3IRBAG, all rights reserved. Do not re-upload, whole or in parts. The source code is not published. The pack includes the Dirt Town Mod Loader 4.1.7 by veilednet and Dear ImGui (both MIT). Brand names belong to their owners, who are not affiliated with this project. Fan-made, not affiliated with the makers of Dirt Town.

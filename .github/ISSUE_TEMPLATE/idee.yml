@@ -1,0 +1,15 @@
+name: "Idée / Idea"
+description: "Une machine, un métier, un lieu à ajouter / A machine, job or place to add"
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: "Ton idée / Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: "À quoi elle servirait en jeu ? / What would it bring to the game?"
